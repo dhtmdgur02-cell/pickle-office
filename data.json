@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:50:00+09:00",
+  "updatedAt": "2026-11-30T21:05:00+09:00",
   "office": {
     "name": "피클 오피스",
     "room": "승혁 님 작업실",
@@ -14,7 +14,7 @@
       "name": "홈픽77 스튜디오",
       "sub": "쇼츠 · 릴스 · 인포크링크",
       "zone": "studio",
-      "accent": "amber"
+      "accent": "green"
     },
     {
       "id": "f2",
@@ -22,7 +22,7 @@
       "name": "나스닥 · 블로그",
       "sub": "네이버 zeta1222 · 증시 브리핑/속보",
       "zone": "research",
-      "accent": "mint"
+      "accent": "red"
     },
     {
       "id": "f1",
@@ -41,25 +41,31 @@
       "accent": "blue",
       "short": "증시 · 총괄",
       "desc": "나스닥과 긴급 속보를 지켜보고, 사무실 전체 업무를 배분·점검하는 블랙의 자리입니다. 쿠팡·운영 업무도 여기서 챙깁니다.",
-      "people": ["black"]
+      "people": [
+        "black"
+      ]
     },
     {
       "id": "studio",
       "name": "쇼츠 스튜디오",
       "floor": "3F",
-      "accent": "amber",
+      "accent": "green",
       "short": "쇼츠 · 릴스",
       "desc": "homepick 릴스와 유튜브 쇼츠를 찍고 편집하는 촬영 존입니다. 편집 데스크와 카메라, 링라이트가 있습니다.",
-      "people": ["black1"]
+      "people": [
+        "black1"
+      ]
     },
     {
       "id": "research",
       "name": "리서치 · 블로그 존",
       "floor": "2F",
-      "accent": "mint",
+      "accent": "red",
       "short": "블로그 · 인스타",
       "desc": "네이버 블로그(zeta1222) 글과 인스타그램(@homepick77) 소재를 찾고 정리하는 자료실 겸 집필 존입니다.",
-      "people": ["black2"]
+      "people": [
+        "black2"
+      ]
     },
     {
       "id": "lounge",
@@ -80,36 +86,57 @@
       "badge": "본체",
       "accent": "blue",
       "role": "총괄 · 대시보드 · 증시",
-      "status": { "key": "active", "label": "가동 중" },
+      "status": {
+        "key": "active",
+        "label": "가동 중"
+      },
       "current": "증시 속보 감시 중, 사무실 대시보드 운영",
-      "usage": { "default": 58 }
+      "usage": {
+        "default": 58
+      }
     },
     {
       "id": "black1",
       "seat": "자리 2",
-      "name": "블랙1",
+      "name": "그린",
       "handle": "@beullaeg19",
       "badge": "쇼츠",
-      "accent": "amber",
+      "accent": "green",
       "role": "유튜브 쇼츠 전담 (홈픽77)",
-      "status": { "key": "ready", "label": "준비 완료" },
-      "current": "협업 수락 완료, 첫 업무 배분 대기",
-      "usage": { "default": 12 }
+      "status": {
+        "key": "ready",
+        "label": "준비 완료"
+      },
+      "current": "쇼츠 도입부: 문제제기·공감유도 규칙 적용",
+      "usage": {
+        "default": 12
+      }
     },
     {
       "id": "black2",
       "seat": "자리 3",
-      "name": "블랙2",
+      "name": "레드",
       "handle": "@beullaeg29",
       "badge": "블로그 · 인스타",
-      "accent": "mint",
-      "role": "블로그(zeta1222) · 리서치 · 인스타(@homepick77)",
-      "status": { "key": "ready", "label": "준비 완료" },
+      "accent": "red",
+      "role": "네이버 블로그(zeta1222) · 리서치 · 인스타(@homepick77) 전담",
+      "status": {
+        "key": "ready",
+        "label": "준비 완료"
+      },
       "current": "협업 수락 완료, 첫 업무 배분 대기",
-      "usage": { "default": 9 }
+      "usage": {
+        "default": 9
+      }
     }
   ],
   "activity": [
+    {
+      "time": "20:44",
+      "kind": "done",
+      "text": "homepick_010 3채널 발행",
+      "detail": "인포크링크 · 인스타 릴스 · 유튜브 쇼츠"
+    },
     {
       "time": "20:20",
       "kind": "info",
@@ -139,23 +166,19 @@
       "kind": "info",
       "text": "개장 전 브리핑 발송",
       "detail": "나스닥 중심 · 평일 정기"
-    },
-    {
-      "time": "04:00",
-      "kind": "done",
-      "text": "사용량 초기화",
-      "detail": "매일 04:00 KST 리셋"
     }
   ],
   "tasks": [
     {
       "id": "homepick-010",
       "title": "homepick_010 릴스·쇼츠 제작 및 발행",
-      "detail": "상품 선정 뒤 인포크링크 등록, 인스타 릴스와 유튜브 쇼츠 동시 게시. 자막은 화면 아래쪽 배치 규칙으로.",
-      "status": "doing",
-      "owners": ["black1"],
+      "detail": "인포크링크 등록, 인스타 릴스와 유튜브 쇼츠 동시 게시 완료. 자막은 화면 아래쪽 배치 규칙으로.",
+      "status": "done",
+      "owners": [
+        "black1"
+      ],
       "priority": "high",
-      "meta": "인포크 · 릴스 · 쇼츠",
+      "meta": "11/30 20:44",
       "zone": "studio"
     },
     {
@@ -163,7 +186,9 @@
       "title": "쿠팡 데일리딜 21:30 가격 갱신",
       "detail": "등록 상품 가격을 21:30에 다시 확인해 data/deals.json을 갱신하고 사이트에 반영.",
       "status": "doing",
-      "owners": ["black"],
+      "owners": [
+        "black"
+      ],
       "priority": "normal",
       "meta": "정기 · 매일 21:30",
       "zone": "ops"
@@ -173,7 +198,9 @@
       "title": "증시 긴급 속보 30분 감시 & 개장 전 브리핑",
       "detail": "평일 나스닥 중심. 30분마다 긴급 속보를 확인하고 개장 전 브리핑을 보냄.",
       "status": "doing",
-      "owners": ["black"],
+      "owners": [
+        "black"
+      ],
       "priority": "normal",
       "meta": "정기 · 30분 간격",
       "zone": "ops"
@@ -183,7 +210,10 @@
       "title": "블로그 11/30 초안 2편 발행 & 오타 3건 수정",
       "detail": "글과 이미지는 드라이브에 올라가 있고, 발행은 승혁 님이 직접. 기존 글 오타 3건도 함께 수정.",
       "status": "waiting",
-      "owners": ["seunghyeok", "black2"],
+      "owners": [
+        "seunghyeok",
+        "black2"
+      ],
       "priority": "normal",
       "meta": "승혁 님 발행",
       "zone": "research"
@@ -193,7 +223,9 @@
       "title": "쿠팡 파트너스 본인인증(MFA)",
       "detail": "파트너스 링크 발급과 정산에 필요한 본인인증. 승혁 님이 직접 진행.",
       "status": "waiting",
-      "owners": ["seunghyeok"],
+      "owners": [
+        "seunghyeok"
+      ],
       "priority": "normal",
       "meta": "승혁 님 직접",
       "zone": "ops"
@@ -203,7 +235,9 @@
       "title": "homepick_009 보풀제거기 3채널 발행",
       "detail": "인포크링크 19번 등록, 인스타 릴스와 유튜브 쇼츠 게시 완료.",
       "status": "done",
-      "owners": ["black"],
+      "owners": [
+        "black"
+      ],
       "priority": "normal",
       "meta": "11/30 12:53",
       "zone": "studio"
@@ -213,7 +247,9 @@
       "title": "11/30 채널 성과 리포트 정리",
       "detail": "유튜브 3,415뷰, 인스타 0뷰 2편, 쿠파스 클릭 1건 등 채널별 성과 점검.",
       "status": "done",
-      "owners": ["black"],
+      "owners": [
+        "black"
+      ],
       "priority": "normal",
       "meta": "11/30 03:23",
       "zone": "ops"
@@ -223,7 +259,10 @@
       "title": "블랙1·블랙2 피클 대화방 연결 확인",
       "detail": "두 피클 모두 협업 수락 회신. 이제 대화방으로 업무를 넘길 수 있음.",
       "status": "done",
-      "owners": ["black1", "black2"],
+      "owners": [
+        "black1",
+        "black2"
+      ],
       "priority": "high",
       "meta": "11/30 20:25",
       "zone": "ops"
@@ -233,7 +272,9 @@
       "title": "피클 오피스 아이소메트릭 개편",
       "detail": "사무실 도면·층별 안내·사용량 게이지를 갖춘 2.0 대시보드로 배포.",
       "status": "done",
-      "owners": ["black"],
+      "owners": [
+        "black"
+      ],
       "priority": "normal",
       "meta": "11/30 20:50",
       "zone": "research"
