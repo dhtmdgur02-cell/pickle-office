@@ -111,11 +111,11 @@
       "board  board board";
   }
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
-  .floors{grid-area:floors;padding:14px}
-  .stage{grid-area:stage}
+  .floors{grid-area:floors;padding:14px;min-width:0}
+  .stage{grid-area:stage;min-width:0}
   .stats{grid-area:stats}
-  .rail{grid-area:rail;display:grid;gap:12px}
-  .board{grid-area:board;padding:16px}
+  .rail{grid-area:rail;display:grid;gap:12px;min-width:0}
+  .board{grid-area:board;padding:16px;min-width:0}
 
   .panel-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}
   .panel-head h2{margin:0;font-size:13px;font-weight:750;letter-spacing:-0.02em}
@@ -457,8 +457,9 @@
     .btn{padding:8px 11px;font-size:12.5px;border-radius:9px}
     .btn .plus{font-size:13px}
 
-    .shell{display:grid;grid-template-columns:1fr;padding:0 0 12px;gap:11px;
+    .shell{display:grid;grid-template-columns:minmax(0,1fr);padding:0 0 12px;gap:11px;
       grid-template-areas:"stage" "floors" "stats" "rail" "board"}
+    .stage-inner{width:104%;margin-left:-2%}
     .stage{border-radius:0;border-left:0;border-right:0;border-top:0;box-shadow:none;
       background:radial-gradient(560px 240px at 50% 0%,#fff 0%,rgba(255,255,255,0) 70%),linear-gradient(180deg,#f8fafe,#e9eefa)}
     .stage-tag{top:10px;left:10px;padding:5px 9px 5px 6px;border-radius:11px}
