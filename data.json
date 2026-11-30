@@ -1,11 +1,76 @@
 {
-  "updatedAt": "2026-11-30T20:25:00+09:00",
+  "updatedAt": "2026-11-30T20:50:00+09:00",
   "office": {
     "name": "피클 오피스",
     "room": "승혁 님 작업실",
     "timezone": "Asia/Seoul",
+    "resetHour": 4,
     "repo": "https://github.com/dhtmdgur02-cell/pickle-office"
   },
+  "floors": [
+    {
+      "id": "f3",
+      "level": "3F",
+      "name": "홈픽77 스튜디오",
+      "sub": "쇼츠 · 릴스 · 인포크링크",
+      "zone": "studio",
+      "accent": "amber"
+    },
+    {
+      "id": "f2",
+      "level": "2F",
+      "name": "나스닥 · 블로그",
+      "sub": "네이버 zeta1222 · 증시 브리핑/속보",
+      "zone": "research",
+      "accent": "mint"
+    },
+    {
+      "id": "f1",
+      "level": "1F",
+      "name": "쿠팡 · 운영",
+      "sub": "쿠팡 리뷰 · 데일리딜 · 리서치",
+      "zone": "ops",
+      "accent": "blue"
+    }
+  ],
+  "zones": [
+    {
+      "id": "ops",
+      "name": "총괄 관제석",
+      "floor": "1F",
+      "accent": "blue",
+      "short": "증시 · 총괄",
+      "desc": "나스닥과 긴급 속보를 지켜보고, 사무실 전체 업무를 배분·점검하는 블랙의 자리입니다. 쿠팡·운영 업무도 여기서 챙깁니다.",
+      "people": ["black"]
+    },
+    {
+      "id": "studio",
+      "name": "쇼츠 스튜디오",
+      "floor": "3F",
+      "accent": "amber",
+      "short": "쇼츠 · 릴스",
+      "desc": "homepick 릴스와 유튜브 쇼츠를 찍고 편집하는 촬영 존입니다. 편집 데스크와 카메라, 링라이트가 있습니다.",
+      "people": ["black1"]
+    },
+    {
+      "id": "research",
+      "name": "리서치 · 블로그 존",
+      "floor": "2F",
+      "accent": "mint",
+      "short": "블로그 · 인스타",
+      "desc": "네이버 블로그(zeta1222) 글과 인스타그램(@homepick77) 소재를 찾고 정리하는 자료실 겸 집필 존입니다.",
+      "people": ["black2"]
+    },
+    {
+      "id": "lounge",
+      "name": "라운지 · 회의실",
+      "floor": "—",
+      "accent": "wood",
+      "short": "공용",
+      "desc": "업무를 나눠 확인하고 잠깐 쉬어 가는 공용 공간입니다. 소파와 테이블, 화분이 놓여 있습니다.",
+      "people": []
+    }
+  ],
   "pickles": [
     {
       "id": "black",
@@ -13,9 +78,11 @@
       "name": "블랙",
       "handle": "@ohseunghyeog3",
       "badge": "본체",
+      "accent": "blue",
       "role": "총괄 · 대시보드 · 증시",
       "status": { "key": "active", "label": "가동 중" },
-      "current": "증시 속보 감시 중, 사무실 대시보드 운영"
+      "current": "증시 속보 감시 중, 사무실 대시보드 운영",
+      "usage": { "default": 58 }
     },
     {
       "id": "black1",
@@ -23,9 +90,11 @@
       "name": "블랙1",
       "handle": "@beullaeg19",
       "badge": "쇼츠",
+      "accent": "amber",
       "role": "유튜브 쇼츠 전담 (홈픽77)",
-      "status": { "key": "ready", "label": "가동 준비 완료" },
-      "current": "협업 수락 완료, 첫 업무 배분 대기"
+      "status": { "key": "ready", "label": "준비 완료" },
+      "current": "협업 수락 완료, 첫 업무 배분 대기",
+      "usage": { "default": 12 }
     },
     {
       "id": "black2",
@@ -33,9 +102,49 @@
       "name": "블랙2",
       "handle": "@beullaeg29",
       "badge": "블로그 · 인스타",
+      "accent": "mint",
       "role": "블로그(zeta1222) · 리서치 · 인스타(@homepick77)",
-      "status": { "key": "ready", "label": "가동 준비 완료" },
-      "current": "협업 수락 완료, 첫 업무 배분 대기"
+      "status": { "key": "ready", "label": "준비 완료" },
+      "current": "협업 수락 완료, 첫 업무 배분 대기",
+      "usage": { "default": 9 }
+    }
+  ],
+  "activity": [
+    {
+      "time": "20:20",
+      "kind": "info",
+      "text": "대시보드 오픈",
+      "detail": "피클 오피스 2.0 · 아이소메트릭 도면 개편"
+    },
+    {
+      "time": "20:12",
+      "kind": "done",
+      "text": "블랙1 수락",
+      "detail": "쇼츠 스튜디오 자리 배치 완료"
+    },
+    {
+      "time": "20:10",
+      "kind": "done",
+      "text": "블랙2 수락",
+      "detail": "리서치·블로그 존 자리 배치 완료"
+    },
+    {
+      "time": "12:53",
+      "kind": "done",
+      "text": "homepick_009 3채널 발행",
+      "detail": "인포크링크 19번 · 릴스 · 쇼츠"
+    },
+    {
+      "time": "09:10",
+      "kind": "info",
+      "text": "개장 전 브리핑 발송",
+      "detail": "나스닥 중심 · 평일 정기"
+    },
+    {
+      "time": "04:00",
+      "kind": "done",
+      "text": "사용량 초기화",
+      "detail": "매일 04:00 KST 리셋"
     }
   ],
   "tasks": [
@@ -44,9 +153,10 @@
       "title": "homepick_010 릴스·쇼츠 제작 및 발행",
       "detail": "상품 선정 뒤 인포크링크 등록, 인스타 릴스와 유튜브 쇼츠 동시 게시. 자막은 화면 아래쪽 배치 규칙으로.",
       "status": "doing",
-      "owners": ["black"],
+      "owners": ["black1"],
       "priority": "high",
-      "meta": "인포크 · 릴스 · 쇼츠"
+      "meta": "인포크 · 릴스 · 쇼츠",
+      "zone": "studio"
     },
     {
       "id": "dailydeal-2130",
@@ -55,7 +165,8 @@
       "status": "doing",
       "owners": ["black"],
       "priority": "normal",
-      "meta": "정기 · 매일 21:30"
+      "meta": "정기 · 매일 21:30",
+      "zone": "ops"
     },
     {
       "id": "market-watch",
@@ -64,7 +175,8 @@
       "status": "doing",
       "owners": ["black"],
       "priority": "normal",
-      "meta": "정기 · 30분 간격"
+      "meta": "정기 · 30분 간격",
+      "zone": "ops"
     },
     {
       "id": "blog-1130",
@@ -73,7 +185,8 @@
       "status": "waiting",
       "owners": ["seunghyeok", "black2"],
       "priority": "normal",
-      "meta": "승혁 님 발행"
+      "meta": "승혁 님 발행",
+      "zone": "research"
     },
     {
       "id": "coupang-mfa",
@@ -82,7 +195,8 @@
       "status": "waiting",
       "owners": ["seunghyeok"],
       "priority": "normal",
-      "meta": "승혁 님 직접"
+      "meta": "승혁 님 직접",
+      "zone": "ops"
     },
     {
       "id": "homepick-009",
@@ -91,7 +205,8 @@
       "status": "done",
       "owners": ["black"],
       "priority": "normal",
-      "meta": "11/30 04:28"
+      "meta": "11/30 12:53",
+      "zone": "studio"
     },
     {
       "id": "daily-report-1130",
@@ -100,7 +215,8 @@
       "status": "done",
       "owners": ["black"],
       "priority": "normal",
-      "meta": "11/30 03:23"
+      "meta": "11/30 03:23",
+      "zone": "ops"
     },
     {
       "id": "black-link-check",
@@ -109,16 +225,18 @@
       "status": "done",
       "owners": ["black1", "black2"],
       "priority": "high",
-      "meta": "11/30 20:25"
+      "meta": "11/30 20:25",
+      "zone": "ops"
     },
     {
       "id": "office-v1",
-      "title": "피클 사무실 대시보드 1차 배포",
-      "detail": "pickle-office 저장소 루트에 데스크 보드와 업무 보드, 새 업무 지시 패널을 올림.",
+      "title": "피클 오피스 아이소메트릭 개편",
+      "detail": "사무실 도면·층별 안내·사용량 게이지를 갖춘 2.0 대시보드로 배포.",
       "status": "done",
       "owners": ["black"],
       "priority": "normal",
-      "meta": "11/30 20:25"
+      "meta": "11/30 20:50",
+      "zone": "research"
     }
   ]
 }
